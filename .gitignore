@@ -1,0 +1,16 @@
+# Patient data: never commit
+data/
+bdi-hackathon-2026-sampled-dataset/
+*.xlsx
+!results/*.xlsx
+
+# Patient-level outputs
+outputs/
+*.html
+
+# Python / local
+__pycache__/
+.venv/
+.matplotlib*/
+.DS_Store
+.env
