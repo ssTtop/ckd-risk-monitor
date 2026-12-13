@@ -7,6 +7,8 @@ A prototype that ranks **hypertension patients** for follow-up on possible futur
 > This is a hackathon prototype for prioritising follow-up. It is **not** a CKD
 > diagnosis tool and is not meant for clinical use.
 
+![HT Sentinel workflow](docs/workflow.png)
+
 ## The problem
 
 Doctors see many hypertension patients, and some of them later develop CKD.
@@ -41,6 +43,8 @@ led the data analysis, and built the risk calculator.
 | V1.2 Full-Tech + Medication | 0.651 | 0.458 | 0.542 |
 | V1.2 SimpleImputer Benchmark | 0.598 | 0.381 | 0.000 |
 
+![Model comparison](docs/model_comparison.png)
+
 **4. Risk calculator (Rule-based Score V0)**
 
 | Rule | Points |
@@ -72,6 +76,7 @@ team chose the simpler, explainable score for the prototype.
 |---|---|
 | `gen_report.py` | Main pipeline: labels, features, leakage audit, model comparison |
 | `build_v1_2_dashboard.py` | Builds the HTML dashboard from the pipeline outputs |
+| `docs/` | Workflow diagram and model comparison chart |
 | `results/model_comparison.xlsx` | Summary, per-fold metrics and coefficients |
 | `results/population_summary.xlsx` | Cohort counts |
 | `results/feature_missingness.xlsx` | Missing rate per feature |
